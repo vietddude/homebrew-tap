@@ -1,8 +1,8 @@
 class Modvac < Formula
   desc "pnpm-style storage for the Go module cache: prune and dedupe"
   homepage "https://github.com/vietddude/modvac"
-  url "https://github.com/vietddude/modvac/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "8d7d91c61f6ca1610d5925e66f0c544fb5a30b309ff30f1d4b207d9e40713ee6"
+  url "https://github.com/vietddude/modvac/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "ac21c18c685490efad69f94915c04247f78efadba88620476d2d92b94b40248b"
   license "MIT"
 
   depends_on "go" => :build
